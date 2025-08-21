@@ -1,0 +1,4 @@
+
+dash
+matplotlib
+dash-bootstrap-components
